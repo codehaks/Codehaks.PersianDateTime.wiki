@@ -9,11 +9,12 @@ You can use nuget.org to install this package :
 **PM> Install-Package Codehaks.PersianDateTime**
 
 After adding Codehaks.PersianDateTime name space to you razor views or C# classes you can use it as extension to DateTime object : 
-`<h3>ToPersianDate :  @DateTime.Now.ToPersianDate()</h3>`
+```html
+<h3>ToPersianDate :  @DateTime.Now.ToPersianDate()</h3>`
 <h3>ToPersianDateTime : @DateTime.Now.ToPersianDateTime()</h3>
 <h3>ToFullPersianDate : @DateTime.Now.ToFullPersianDate()</h3>
 <h3>ToFullPersianDateTime : @DateTime.Now.ToFullPersianDateTime()</h3>
-
+```
 
 ***
 
